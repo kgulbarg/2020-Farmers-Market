@@ -31,7 +31,11 @@ GET   /cropsIn/:location            controllers.CropController.cropsIn(location:
 
 GET   /getLocations                 controllers.CropController.getLocations()
 
+GET   /getCropTypes/:location                 controllers.CropController.getCropTypes(location: String)
+
 DELETE  /rejectCrop/:cid            controllers.UncheckedCropController.deleteCrop(cid: Long)
+
+GET   /getFarmer/:fid                 controllers.RegisterController.getFarmer(fid: Long)
 
 # Map static resources from the /public folder to the /assets URL path
 GET     /assets/*file               controllers.Assets.at(path="/public", file)
