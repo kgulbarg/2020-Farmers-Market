@@ -10,7 +10,7 @@ import FarmerProfile from './FarmerProfile'
 
 var body;
 
-export default class ViewBuyer extends Component{
+export default class Payment extends Component{
     constructor(props) {
         super(props);
         this.state = {
@@ -66,7 +66,7 @@ export default class ViewBuyer extends Component{
 
     render() {
         return (<div>
-            <Nav uid = {this.state.fid} role={'buyer'}/>
+            <Nav uid = {this.state.buyerId} role={'buyer'}/>
             <div style={{'background-image' : 'url(' + logo +')' }} className = "auth-home" >
             <Row>
                 <div className= "auth-inner"><h1>Payment</h1><hr/>
