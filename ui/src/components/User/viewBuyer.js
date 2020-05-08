@@ -43,7 +43,7 @@ export default class ViewBuyer extends Component{
                 <Row><Col>Name:</Col><Col>{this.state.winner.name}<br/></Col></Row>
                 <Row><Col>Mobile:</Col><Col>{this.state.winner.mobile}<br/></Col></Row>
                 <Row><Col>Email:</Col><Col>{this.state.winner.email}<br/></Col></Row>
-                <Row><Col>Rating:</Col><Col>{this.state.winner.rating}<br/></Col></Row>
+                <Row><Col>Rating:</Col><Col>{this.state.winner.rating} &nbsp; &nbsp; (out of {this.state.winner.numrating})<br/></Col></Row>
             </div>
         );
     }
